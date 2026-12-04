@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Cream+Soda&display=swap');
+:root{
+    --main-color: #293865;
+    --secundary-color: #843054;
+    --blue: #8BCCB9;
+    --lighblue: #C4FFE6;
+    --white: #ffffff;
+    --black: #000000;
+
+}
+*,*::before, *::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+body{
+    font-family: "Cherry Cream Soda", system-ui;
+    font-size: 16px;
+    font-weight: 600;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+.navbar{
+    background-color: var(--blue);
+    color: var(--secundary-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    position: sticky;
+    top:0;
+    z-index: 10;
+
+
+}
+.navbar-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 8px;
+
+}
+.nav-link{
+    color: var(--main-color); /*COLOR DEL MENUDE LAS LETRA*/
+    font-size: 18px; /*TAMANO DE LA LETRA*/
+    text-transform: uppercase; /*COLOCA TODO EL TEXTO EN MAYUSCULA*/
+} 
+.nav-link:hover{
+    color: var(--secundary-color)
+}
+@media (min-width:768px){
+    .navbar{
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 12px 40px;
+    }
+    .logo-header{
+        width: 350px;
+    }
+}
