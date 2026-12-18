@@ -1,0 +1,26 @@
+/*footer*/
+.logo-footer{
+    width: 200px;
+}
+.footer-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    background-color: var(--lighblue);
+    color: var(--white);
+    padding: 30px;
+}
+.footer-container .col h3{
+    color: var(--main-color);
+    font-size: 14px;
+    font-weight: 400px;
+}
+.footer-container .col ul li a{
+    font-size: 14px;
+    line-height: 1.3em;
+    color: var(--main-color);
+
+}
+.footer-container .col ul li a:hover{
+    color: var(--secundary-color);
+}

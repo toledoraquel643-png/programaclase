@@ -1,0 +1,21 @@
+/* Quienes somos */
+.quienes-somos{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+}
+.img-responsive{
+    width: 600px;
+    height: auto;
+}
+.p-40{
+    padding: 40px;
+}
+h2{
+    font-size: 36px;
+    font-weight: 800px;
+
+}
+.text-blue{
+    color: var(--blue);
+
+}

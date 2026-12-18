@@ -1,0 +1,22 @@
+/*servicios */
+.servicios{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    background-color: var(--blue);
+    color: var(--main-color);
+    padding: 40px 0px;
+    row-gap: 60px;
+}
+.servicios .col i:hover,h3:hover{
+    color: var(--secundary-color)
+}
+.center{ 
+    text-align: center;
+    
+}
+.title{
+    padding: 40px;
+    background-color: var(--blue);
+    color: var(--main-color);
+}
